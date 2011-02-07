@@ -1,0 +1,7 @@
+A physical human is a `person`. When they want to play a game of HvZ, they must create an entry in `registrations` mapping that person to the game.
+
+## Controller Actions:
+* `registrations#new`: The way a person registers for a game. E.g. A player goes to `http://example.com/registrations/new`, and, after a login, is displayed a list of games (which have registration open). [Mockup](http://dl.dropbox.com/u/80891/HvZ/registrations1.jpg).
+* `registrations#list`: In [my mockup](http://dl.dropbox.com/u/80891/HvZ/registrations1.jpg), shows the leaderboard, but I'm thinking a leaderboard is more logical in `games#show`. `registrations#list` should show a logged-in person the games they have currently played in and their tag code(s).
+* `registrations#create`: This controller action will contain the code for actually saving the created registration. But also it will serve to inform players that their registration was successful and tell them their tag code.
+* `registrations#edit`: _(Admin Only)_ Allows admins to manually modify what faction a player is currently on as well as if they're an OZ. Also, it should allow admins to feed an individual player (though I omitted that on the [mockup](http://dl.dropbox.com/u/80891/HvZ/registrations1.jpg))
