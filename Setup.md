@@ -20,7 +20,9 @@ A quick setup document.
 
 4) gem install bundler
 
-5) bundle install
+5) Pull down the code from here, and get into the directory which contains "Gemfile"
 
-6) rake db:schema:load
+6) bundle install
+
+7) rake db:schema:load
 
