@@ -10,6 +10,7 @@ A quick setup document.
 
 
 2) Set up config/database.yml to point to Postgresql.
+
     development:  adapter: postgresql
        host: localhost  port: 5432
        username: [postgres username]
