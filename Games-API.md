@@ -1,6 +1,6 @@
 Not sure how this is going to turn out yet.
 
-/api/games/:id?type=players&param=value
+/api/game/:id?type=players&param=value
 
 Params you can pass:
 :id  (Mandatory) The ID of the game you wish to retrieve information about
