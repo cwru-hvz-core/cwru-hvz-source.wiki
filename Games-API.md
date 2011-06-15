@@ -12,9 +12,9 @@ Returns a JSON object (although as text/html when cached) containing an array of
 * `id` - That player's unique out-of-game ID.
 * `current_faction` - The current faction of that player. (see Factions on this wiki) (Note: I'm not sure how often this is updated) Note: You can always determine the current_faction based on the current time (see `now`, below) and that player's state history. This is simply for convenience.
 * `name` - The player's given name
-* `score` - The player's score
+* `score` - The player's cached score. This is not affected by time.
 * `state_history` - Gives, to the best of the game engine's knowledge, that player's state history. That is, the time that the player started being on the given faction. All players except OZ should have "human" set to the game's beginning. Note: deceased dates are set in the future for zombies. So, when populating a graph, make sure you don't populate it beyond the current time, or people might get confused.
-
+* `is_oz` - Whether that player is an Original Zombie. Note: When OZs have not been revealed, the true OZs will have this value set to `false` and their `score` to their score had they been a human the whole time. When OZs have not been revealed, fake player entries will be created with the name "????" but with the correct score.
 
 Type = info:
 Returns a JSON object (although as text/html when cached) containing the following attributes:
