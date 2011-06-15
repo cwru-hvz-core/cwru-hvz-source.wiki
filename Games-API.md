@@ -8,6 +8,7 @@ Params you can pass:
 
 Type = players:
 Returns a JSON object (although as text/html when cached) containing an array of players. Each player has the following attributes:
+
 * `id` - That player's unique out-of-game ID.
 * `current_faction` - The current faction of that player. (see Factions on this wiki) (Note: I'm not sure how often this is updated)
 * `name` - The player's given name
@@ -17,6 +18,7 @@ Returns a JSON object (although as text/html when cached) containing an array of
 
 Type = info:
 Returns a JSON object (although as text/html when cached) containing the following attributes:
+
 * `game_begins` - Time that the game begins (should be UTC, but currently isn't)
 * `game_ends`
 * `registration_begins`
