@@ -23,6 +23,7 @@ Returns a JSON object (although as text/html when cached) containing the followi
 * `game_ends`
 * `registration_begins`
 * `registration_ends`
+* `ozs_reveal` - The time that OZs will be revealed on the site and through the API.
 * `now` - The current "game time". Before the game starts, this is equal to `game_begins` and after it ends, this is equal to `game_ends`. So, use this if you're trying to determine anything involving the current time.
 
 
