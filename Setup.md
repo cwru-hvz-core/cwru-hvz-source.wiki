@@ -11,6 +11,14 @@ A quick setup document.
 
 1) Get Postgresql running locally.
 
+1.0) Create the users and stuff for the site:
+
+    postgres=# create user hvz_production with password '[pw]';
+    CREATE ROLE
+    postgres=# [create the database]
+    postgres=# [grant all privileges on database to user]
+
+
 1.1) Note: For me, this was an excruciating experience. The trick was to edit /var/lib/pgsql/data/pg_hba.conf to make it look like this: 
 
     local   all         postgres                          ident
@@ -18,6 +26,7 @@ A quick setup document.
     # IPv4 local connections:
     host    all         all         127.0.0.1/32          md5
 
+1.2) `service postgresql restart`
 
 2) Set up config/database.yml to point to Postgresql.
 
