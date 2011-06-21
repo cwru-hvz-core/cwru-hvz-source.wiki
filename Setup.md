@@ -1,6 +1,6 @@
-A quick setup document.
+A quick setup document. Not necessarily complete yet.
 
--1) Dependencies: `gcc libxml2-devel libxslt-devel postgresql-devel`
+-1) Dependencies: `gcc git libxml2-devel libxslt-devel postgresql-devel`. So you can probably do a `sudo yum install gcc git libxml2-devel libxslt-devel postgresql-devel` or apt-get.
 
 0) Install rvm. Then run the following commands (note, you might need to install a version of ruby first..?):
 
@@ -19,7 +19,7 @@ A quick setup document.
     postgres=# [grant all privileges on database to user]
 
 
-1.1) Note: For me, this was an excruciating experience. The trick was to edit /var/lib/pgsql/data/pg_hba.conf to make it look like this: 
+1.1) Configure postgresql so you can log in with the users you just created.Note: For me, this was an excruciating experience. The trick was to edit /var/lib/pgsql/data/pg_hba.conf to make it look like this: 
 
     local   all         postgres                          ident
     local   all         all                               md5
@@ -30,12 +30,15 @@ A quick setup document.
 
 2) Set up config/database.yml to point to Postgresql.
 
-    development:  adapter: postgresql
+    development:  
+       adapter: postgresql
        host: localhost  
        port: 5432
        username: [postgres username]
        password: [postgres password]
        database: [postgres database]
+
+    [copy similar format for test and production databases as well]
 
 4) gem install bundler
 
