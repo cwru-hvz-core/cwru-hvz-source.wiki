@@ -1,6 +1,16 @@
 A quick setup document.
 
-1) Get Postgresql running locally. (Note: Install the postgresql-devel package too or you won't be able to build the pg rubygem in step 5) 
+-1) Dependencies: `gcc libxml2-devel libxslt-devel postgresql-devel`
+
+0) Install rvm. Then run the following commands (note, you might need to install a version of ruby first..?):
+
+    rvm package install openssl
+    rvm package install zlib
+    rvm install 1.9.2-p180 --with-zlib-dir=$rvm_path/usr --with-openssl-dir=$HOME/.rvm/usr
+
+
+1) Get Postgresql running locally.
+
 1.1) Note: For me, this was an excruciating experience. The trick was to edit /var/lib/pgsql/data/pg_hba.conf to make it look like this: 
 
     local   all         postgres                          ident
@@ -17,8 +27,6 @@ A quick setup document.
        username: [postgres username]
        password: [postgres password]
        database: [postgres database]
-
-3) Install rvm (everything is easier that way) and then `rvm install 1.9.2`.
 
 4) gem install bundler
 
