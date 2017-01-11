@@ -46,5 +46,5 @@ A quick setup document. Not necessarily complete yet.
 
 6) bundle install
 
-7) rake db:schema:load
+7) Run `rake db:schema:load` to load an empty schema, or `rake db:setup` to load the schema and seed the database with an initial game. See `db/seeds/development.rb` for the seed information. 
 
