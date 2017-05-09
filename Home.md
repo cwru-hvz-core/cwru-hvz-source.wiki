@@ -1,4 +1,3 @@
-# CWRU HvZ Source Wiki
 Welcome to the wiki for `cwru-hvz-source`. Documentation about setup and maintenance of the project can be found here.
 
 Members can edit this wiki from Github in their browser, or by cloning the wiki locally.
