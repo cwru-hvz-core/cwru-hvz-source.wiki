@@ -3,10 +3,10 @@ Welcome to the wiki for `cwru-hvz-source`. Documentation about setup and mainten
 Members can edit this wiki from Github in their browser, or by cloning the wiki locally.
 
 ## Getting Started
-Currently learning how to develop software? Visit our [introduction page](./introduction).
-Want to skip stright to setting up a local dev environment? Visit our [setup page](./Setup).
+Currently learning how to develop software? Visit our [introduction page](Introduction).
+Want to skip stright to setting up a local dev environment? Visit our [setup page](Setup).
 
-[Games Page](https://github.com/ted27/cwru-hvz-source/wiki/Games-Page)
+[Games Page](Games-Page)
 
 [Registrations Page](https://github.com/ted27/cwru-hvz-source/wiki/Registrations-Page)
 
