@@ -8,8 +8,8 @@ Want to skip stright to setting up a local dev environment? Visit our [setup pag
 
 [Games Page](Games-Page)
 
-[Registrations Page](https://github.com/ted27/cwru-hvz-source/wiki/Registrations-Page)
+[Registrations Page](Registrations-Page)
 
-[Missions Page](https://github.com/ted27/cwru-hvz-source/wiki/Missions-Page)
+[Missions Page](Missions-Page)
 
-<https://github.com/ted27/cwru-hvz-source/wiki/Definition-Of-States-(Factions)>
+[Definition of States (Factions)](Definition-Of-States-(Factions))
