@@ -75,6 +75,8 @@ In addition to models, views, and controllers, Rails includes a **router**, whic
 ### Model-View-Controller
 ## Version Control
 In order to keep track of a software project's history, most projects are tracked using some form of **version control**. CWRU HvZ Source uses a popular system called **Git** for this purpose. The git **repository**, which contains everything needed to develop the project, is hosted on Github. 
-Git is widely known to have a high learning curve. Fortunately, many tutorial exist that explain how it is used. I used [this one]() and found it very helpful. 
+
+Git is widely known to have a high learning curve. Fortunately, many tutorial exist that explain how it is used. I used [this one](http://learngitbranching.js.org) and found it very helpful. For in-depth explanations of all of Git's commands, check out the [official documentation](https://git-scm.com/doc). 
+
 ## Build and Dependencies
-CWRU HvZ Source, like most Rails apps, uses 
+Rails applications use the 
